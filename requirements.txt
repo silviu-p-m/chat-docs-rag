@@ -1,0 +1,1 @@
+-e "streamlit\nfaiss-cpu\nopenai\nfpdf\nPyPDF2\npython-docx\npandas\n" 

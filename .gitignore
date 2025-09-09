@@ -1,0 +1,1 @@
+-e "__pycache__/\n.venv/\n.env\n*.pyc\n.DS_Store\n" 
